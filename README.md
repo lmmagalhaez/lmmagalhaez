@@ -6,7 +6,7 @@ Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou
  
 <img src="./cartoes.svg" width="100%" alt="Estudando para o ENEM; quero cursar Sistemas de Informação, CC ou Eng. de Software; aprendendo HTML, CSS e JS; meta: full-stack">
  
-<img src="./divisor.svg" width="90%" alt="">
+<img src="./divisor.svg" width="100%" alt="">
  
 ## Aprendendo agora
  
