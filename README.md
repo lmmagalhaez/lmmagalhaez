@@ -22,7 +22,7 @@ Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou
  
 <img src="./digitando.svg" width="100%" alt="Lorena em código: ENEM, aprendendo HTML, CSS e JS, meta full-stack">
  
-<img src="./orbita.svg" width="90%" alt="Animação de órbitas em volta de um símbolo de código">
+<img src="./orbita.svg" width="100%" alt="Animação de órbitas em volta de um símbolo de código">
  
 <img src="./divisor.svg" width="100%" alt="">
  
