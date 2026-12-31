@@ -1,4 +1,4 @@
-<img src="./topo-final.svg" width="100%" alt="Lorena Macêdo Magalhães">
+<img src="./topo-final.svg" width="80%" alt="Lorena Macêdo Magalhães">
  
 ## Sobre mim
  
