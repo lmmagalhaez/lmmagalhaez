@@ -1,8 +1,9 @@
-<img src="./topo-final.svg" width="80%" alt="Lorena Macêdo Magalhães">
+<img src="./topo-final.svg" width="95%" alt="Lorena Macêdo Magalhães">
  
 ## Sobre mim
  
-Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou **aprendendo** a programar. O que mais gosto é o **front-end**.
+Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou **aprendendo** a programar. 
+O que mais gosto é o **front-end**.
  
 <img src="./cartoes.svg" width="100%" alt="Estudando para o ENEM; quero cursar Sistemas de Informação, CC ou Eng. de Software; aprendendo HTML, CSS e JS; meta: full-stack">
  
