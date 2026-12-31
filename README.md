@@ -6,7 +6,7 @@ Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou
  
 <img src="./cartoes.svg" width="100%" alt="Estudando para o ENEM; quero cursar Sistemas de Informação, CC ou Eng. de Software; aprendendo HTML, CSS e JS; meta: full-stack">
  
-<img src="./divisor.svg" width="100%" alt="">
+<img src="./divisor.svg" width="90%" alt="">
  
 ## Aprendendo agora
  
@@ -16,13 +16,13 @@ Oi! Estou me preparando para o **ENEM**, quero seguir carreira em **TI** e estou
  
 ## Projetos
  
-<img src="./cards-projetos.svg" width="100%" alt="Contador de Calorias, em breve; Coming soon">
+<img src="./cards-projetos.svg" width="90%" alt="Contador de Calorias, em breve; Coming soon">
  
 ## Sobre mim em código
  
 <img src="./digitando.svg" width="100%" alt="Lorena em código: ENEM, aprendendo HTML, CSS e JS, meta full-stack">
  
-<img src="./orbita.svg" width="100%" alt="Animação de órbitas em volta de um símbolo de código">
+<img src="./orbita.svg" width="90%" alt="Animação de órbitas em volta de um símbolo de código">
  
 <img src="./divisor.svg" width="100%" alt="">
  
